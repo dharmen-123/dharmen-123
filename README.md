@@ -3,19 +3,14 @@
 <img src="./assets/01-hero.svg" width="100%" alt="Dharmendra Chilhate animated profile hero">
 
 </div>
-
 <br>
 
 <div align="center">
-
 <img src="./assets/03-about.svg" width="100%" alt="About Dharmendra Chilhate">
-
 </div>
 
 <div align="center">
-
 <img src="./assets/04-tech-stack.svg" width="100%" alt="Dharmendra Chilhate tech stack">
-
 </div>
 
 ## 🚀 Featured Projects
