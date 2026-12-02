@@ -27,11 +27,11 @@
 
 </div>
 
-<div align="center">
+<!-- <div align="center">
 
 <img src="./assets/02-activity.svg" width="100%" alt="Animated GitHub activity section">
 
-</div>
+</div> -->
 
 
 ## GitHub Stats
@@ -49,15 +49,15 @@
 <img src="https://streak-stats.demolab.com?user=dharmen-123&theme=tokyonight&hide_border=true"/>
 </p>
 
-<div align="center">
+<!-- <div align="center">
 
 <img src="./assets/07-right-dashboard.svg" width="100%" alt="Animated GitHub dashboard">
 
-</div>
+</div> -->
 
 <div align="center">
 
-<img src="./assets/08-connect.svg" width="100%" alt="Let's connect">
+<!-- <img src="./assets/08-connect.svg" width="100%" alt="Let's connect"> -->
 
 <br>
 
